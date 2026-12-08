@@ -1,4 +1,4 @@
-# Hi there, I'm Yousef Hares 👋
+﻿# Hi there, I'm Yousef Hares 👋
 
 ### Cybersecurity Student | Malware Analysis Intern | Cloud & Network Security (CCNA)
 
@@ -17,6 +17,16 @@ I am a Cybersecurity & Artificial Intelligence student at **Horus University in 
 - 🌐 **CCNA: Enterprise Networking, Security, and Automation** — *Cisco Networking Academy (NTI)*
 - 🔀 **CCNA: Switching, Routing, and Wireless Essentials** — *Cisco Networking Academy (NTI)*
 - 🔌 **CCNA: Introduction to Networks** — *Cisco Networking Academy (NTI)*
+
+---
+
+### 🔹 Featured Projects
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| [**mnist-digit-classifier**](https://github.com/yousefhares-eng/mnist-digit-classifier) | `Python` · `Scikit-Learn` · `Jupyter` | End-to-end binary & multiclass MNIST digit classification with ROC/AUC evaluation, error analysis, and an interactive web explorer. |
+| [**drift-ring-3d**](https://github.com/yousefhares-eng/drift-ring-3d) | `JavaScript` · `Three.js` · `Node.js` | Interactive 3D luxury car showroom & racing web game with 360° camera, physics, and multiplayer server support. |
+| [**fazaah-marketplace**](https://github.com/yousefhares-eng/fazaah-marketplace) | `TypeScript` · `Next.js` · `NestJS` | Multi-vendor streetwear e-commerce marketplace architecture. |
+| [**nova-ecommerce**](https://github.com/yousefhares-eng/nova-ecommerce) | `HTML5` · `CSS3` · `JavaScript` | Responsive modern storefront and e-commerce UI. |
 
 ---
 
