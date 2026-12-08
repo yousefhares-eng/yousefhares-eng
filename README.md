@@ -21,12 +21,12 @@ I am a Cybersecurity & Artificial Intelligence student at **Horus University in 
 ---
 
 ### 🔹 Featured Projects
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| [**mnist-digit-classifier**](https://github.com/yousefhares-eng/mnist-digit-classifier) | `Python` · `Scikit-Learn` · `Jupyter` | End-to-end binary & multiclass MNIST digit classification with ROC/AUC evaluation, error analysis, and an interactive web explorer. |
-| [**drift-ring-3d**](https://github.com/yousefhares-eng/drift-ring-3d) | `JavaScript` · `Three.js` · `Node.js` | Interactive 3D luxury car showroom & racing web game with 360° camera, physics, and multiplayer server support. |
-| [**fazaah-marketplace**](https://github.com/yousefhares-eng/fazaah-marketplace) | `TypeScript` · `Next.js` · `NestJS` | Multi-vendor streetwear e-commerce marketplace architecture. |
-| [**nova-ecommerce**](https://github.com/yousefhares-eng/nova-ecommerce) | `HTML5` · `CSS3` · `JavaScript` | Responsive modern storefront and e-commerce UI. |
+| Project | Stack | Description | Live Demo |
+| :--- | :--- | :--- | :--- |
+| [**mnist-digit-classifier**](https://github.com/yousefhares-eng/mnist-digit-classifier) | `Python` · `Scikit-Learn` · `Jupyter` | End-to-end binary & multiclass MNIST digit classification with ROC/AUC evaluation, error analysis, and an interactive web explorer. | [Launch App](https://yousefhares-eng.github.io/mnist-digit-classifier/interactive_app.html) |
+| [**drift-ring-3d**](https://github.com/yousefhares-eng/drift-ring-3d) | `JavaScript` · `Three.js` · `Node.js` | Interactive 3D luxury car showroom & racing web game with 360° camera, physics, and multiplayer server support. | [Play Live](https://yousefhares-eng.github.io/drift-ring-3d/) |
+| [**nova-ecommerce**](https://github.com/yousefhares-eng/nova-ecommerce) | `HTML5` · `CSS3` · `JavaScript` | Responsive modern storefront and e-commerce UI. | [View Site](https://yousefhares-eng.github.io/nova-ecommerce/) |
+| [**fazaah-marketplace**](https://github.com/yousefhares-eng/fazaah-marketplace) | `TypeScript` · `Next.js` · `NestJS` | Multi-vendor streetwear e-commerce marketplace architecture. | *Repository* |
 
 ---
 
